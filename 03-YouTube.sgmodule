@@ -1,0 +1,10 @@
+#!name=My Personal Module - YouTube
+#!desc=YouTube privacy and conservative ad-domain rules starter.
+#!author=You
+
+[Rule]
+DOMAIN-SUFFIX,doubleclick.net,REJECT
+DOMAIN-SUFFIX,googleadservices.com,REJECT
+DOMAIN-SUFFIX,googlesyndication.com,REJECT
+# YouTube serves ads and video from overlapping infrastructure.
+# Do not block guessed googlevideo/youtube API domains.

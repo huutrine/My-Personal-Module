@@ -1,0 +1,7 @@
+#!name=My Personal Module - Spotify
+#!desc=Spotify privacy and connection rules starter.
+#!author=You
+
+[Rule]
+# No Spotify API, playback, authentication or CDN domains are blocked.
+# Add narrowly scoped privacy rules only after traffic review.

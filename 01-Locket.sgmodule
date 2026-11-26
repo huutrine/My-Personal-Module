@@ -1,0 +1,7 @@
+#!name=My Personal Module - Locket
+#!desc=Locket privacy and customization starter. No subscription spoofing.
+#!author=You
+
+[Rule]
+# No guessed Locket API/CDN domains are blocked.
+# Filter, widget and video customization require verified app-supported settings.

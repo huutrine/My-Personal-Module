@@ -1,0 +1,5 @@
+# Conservative common ad/measurement endpoints.
+DOMAIN-SUFFIX,doubleclick.net,REJECT
+DOMAIN-SUFFIX,googleadservices.com,REJECT
+DOMAIN-SUFFIX,googlesyndication.com,REJECT
+DOMAIN-SUFFIX,app-measurement.com,REJECT

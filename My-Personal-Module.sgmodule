@@ -1,0 +1,19 @@
+#!name=My Personal Module
+#!desc=Original 3-in-1 Shadowrocket starter for Locket, Spotify and YouTube. Privacy-first; no remote scripts or subscription spoofing.
+#!author=You
+#!homepage=https://github.com/YOUR-GITHUB-USERNAME/My-Personal-Module
+
+# My Personal Module 3IN1 | v1.0.0
+# Locket + Spotify + YouTube
+# Safe starter: no MITM, no remote JS, no credential inspection.
+
+[Rule]
+# Conservative common ad/measurement endpoints.
+# These may affect analytics or ad-supported features.
+DOMAIN-SUFFIX,doubleclick.net,REJECT
+DOMAIN-SUFFIX,googleadservices.com,REJECT
+DOMAIN-SUFFIX,googlesyndication.com,REJECT
+DOMAIN-SUFFIX,app-measurement.com,REJECT
+
+# App-specific rules are intentionally not guessed.
+# Add only after reviewing actual traffic and confirming impact.
